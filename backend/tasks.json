@@ -1,0 +1,41 @@
+{
+  "Backend": {
+    "Başlangıç": [
+      {
+        "title": "REST API Temelleri",
+        "description": "Basit bir FastAPI endpoint yapısı tasarla."
+      }
+    ],
+    "Orta": [
+      {
+        "title": "Görev Üretme Endpointi",
+        "description": "Alan ve seviyeye göre görev dönen API sistemi geliştir."
+      }
+    ]
+  },
+
+  "Yapay Zeka": {
+    "Başlangıç": [
+      {
+        "title": "Prompt Yapısı",
+        "description": "Yapay zekaya görev üretecek bir prompt sistemi tasarla."
+      }
+    ],
+
+    "Orta": [
+      {
+        "title": "LLM Görev Sistemi",
+        "description": "Seçilen alana göre dinamik görev oluşturan yapı planla."
+      }
+    ]
+  },
+
+  "Siber": {
+    "Başlangıç": [
+      {
+        "title": "Şifre Güvenliği",
+        "description": "Güçlü parola kontrol sistemi araştır."
+      }
+    ]
+  }
+}

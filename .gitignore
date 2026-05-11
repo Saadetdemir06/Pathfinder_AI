@@ -1,0 +1,26 @@
+# API keys / secrets
+.env
+*.env
+backend/.env
+mobile/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/__pycache__/
+
+# Flutter
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

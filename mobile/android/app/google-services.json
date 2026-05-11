@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748036945078",
+    "project_id": "saadet-245da",
+    "storage_bucket": "saadet-245da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748036945078:android:5cf629cec02eb2b58ae217",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcMwKhyO1Z5SY_pvO5-P2Be26_S13T1lI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
