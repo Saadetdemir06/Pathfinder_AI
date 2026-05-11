@@ -123,8 +123,7 @@ class C {
   static const green = Color(0xFF22C55E);
   static const red = Color(0xFFEF4444);
 }
-
-const String baseUrl = "http://localhost:8000";
+const String baseUrl = "https://pathfinder-ai-backend-gmwx.onrender.com";
 
 class InternshipProvider extends ChangeNotifier {
   List<UserAccount> users = [];
